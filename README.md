@@ -94,8 +94,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/paachary/personal-app-new.git
-cd personal-app-new
+git clone https://github.com/paachary/personal-vault-frontend.git
+cd personal-vault-frontend
 ```
 
 ### 2. Install Frontend Dependencies
@@ -125,7 +125,7 @@ NEXT_PUBLIC_BACKEND_SERVER_NAME=localhost
 NEXT_PUBLIC_BACKEND_SERVER_PORT=8080
 ```
 
-**Note:** Currently, backend configuration is in `next.config.mjs`. It's recommended to migrate to environment variables for better security and flexibility.
+**Note:** Environment variables for the backend connection should be set in `.env.local`. The `next.config.mjs` file contains Next.js configuration (React Compiler is enabled).
 
 ### Backend Configuration
 
@@ -212,7 +212,7 @@ The production server will be available at `http://localhost:3007`
 ## 📁 Project Structure
 
 ```
-personal-app-new/
+personal-vault-frontend/
 ├── app/                      # Next.js App Router
 │   ├── layout.js            # Root layout with providers & viewport config
 │   ├── page.js              # Home/Dashboard page
