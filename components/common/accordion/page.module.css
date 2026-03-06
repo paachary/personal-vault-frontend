@@ -1,0 +1,6 @@
+.accordion-container {
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    font-weight: bold;
+}

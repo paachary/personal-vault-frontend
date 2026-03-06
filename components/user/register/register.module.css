@@ -1,0 +1,38 @@
+.radio-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+    margin: 10px;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    z-index: 0;
+    margin-bottom: 1rem;
+    /* gap: 1rem; */
+}
+
+.input[type="radio"]:checked + label {
+    color: #005a9c; /* Example of changing text color */
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.label {
+    font-size: 1rem;
+    color: #333333;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.accordion {
+    width: 100%;
+    margin: 0 auto;
+}

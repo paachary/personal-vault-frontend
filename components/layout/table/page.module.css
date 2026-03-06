@@ -1,0 +1,30 @@
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+
+    /* font-family: roboto, sans-serif; */
+
+    /* font-family: reiher-headline, sans-serif; */
+
+    border-collapse: collapse;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.th {
+    background: #dddcdc;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+.td {
+    padding: 10px;
+    border-bottom: 5px solid #ddd;
+}
+
+.tr:hover {
+    background: #eee4e4;
+}

@@ -1,0 +1,37 @@
+.overlay {
+    position: fixed;
+    top: -400;
+    left: 0;
+    width: 120%;
+    height: 140%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensure it sits on top */
+}
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 650px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 2px 10px rgba(230, 156, 66, 0.1);
+    border: 0.1rem solid hsla(2, 76%, 85%, 0.904);
+}
+
+.closeButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.content {
+    margin-top: 10px;
+}

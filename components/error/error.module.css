@@ -1,0 +1,9 @@
+.error-message {
+    color: red;
+    font-weight: 700;
+    font-family: Verdana, Geneva, sans-serif;
+    /* font-family: "Brush Script MT", cursive, sans-serif; */
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    text-align: start;
+}

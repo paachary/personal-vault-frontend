@@ -1,0 +1,33 @@
+.row-container {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.column-2-container {
+    display: grid;
+    grid-template-columns: 250px 250px;
+    gap: 1rem;
+}
+
+.column-4-container {
+    display: grid;
+    grid-template-columns: 150px 350px 150px 350px;
+    gap: 1rem;
+}
+
+.row-col-container {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 3rem;
+    background: rgb(255, 255, 255);
+    border-style: ridge;
+    border-width: 5px;
+    box-sizing: border-box;
+}
+
+.col2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}

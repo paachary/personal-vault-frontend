@@ -1,0 +1,14 @@
+/* Image Section */
+.login-image {
+    flex: 1;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}

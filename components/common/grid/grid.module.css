@@ -1,0 +1,34 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 70% 50%;
+
+    grid-auto-rows: auto;
+    /* Adds space between the grid items */
+    gap: 2rem;
+    /* margin-left: 4rem;
+    margin-right: 2rem;
+    margin-top: 5rem; */
+    /* width: 50%;
+    margin: 0 auto; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.grid-item {
+    padding: 10px;
+}
+
+.form-container {
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.grid-form {
+    display: grid;
+    margin-left: 6rem;
+    grid-template-columns: 50%;
+    gap: 2rem;
+}

@@ -1,0 +1,16 @@
+.report-background {
+    background: #e2f8e2;
+    background: linear-gradient(
+        145deg,
+        #c7f1c7 0%,
+        #ccf8cc 30%,
+        #bdf7bd 70%,
+        #caf5ca 90%,
+        #9eff9e 100%
+    );
+}
+
+.report-container {
+    height: 1100px;
+    overflow-y: scroll;
+}

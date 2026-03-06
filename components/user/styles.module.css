@@ -1,0 +1,38 @@
+.heading {
+    text-align: center;
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+    font-family:
+        "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.h3-heading {
+    text-align: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    font-family:
+        "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    font-size: 1.7rem;
+    font-weight: 800;
+}
+
+.address-communication-container {
+    height: 100%;
+}
+
+.user-email-container {
+    height: 20%;
+}
+
+.title {
+    font-size: 1.4rem;
+    font-family: "source-serif-pro", serif;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0.1rem;
+    margin-bottom: 3rem;
+}

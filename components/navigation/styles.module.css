@@ -1,0 +1,49 @@
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    border-bottom: 0.2rem solid;
+    background: var(--header-background-color);
+}
+
+.navbar {
+    overflow: hidden;
+    margin-right: 1.2rem;
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0.2rem;
+}
+
+.nav-list > li {
+    position: relative;
+}
+
+.nav-list li a {
+    display: block;
+    color: rgb(55, 54, 54);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.nav-list li a:hover {
+    background-color: #aba9a9;
+    color: rgb(255, 255, 255);
+}
+
+.nav-list li a.active {
+    background-color: #04aa6d;
+    color: white;
+}
+
+.listLink a {
+    text-decoration: none;
+    color: inherit;
+    cursor: inherit;
+}

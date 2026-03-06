@@ -1,0 +1,30 @@
+.card {
+    border: 0.1rem solid;
+    overflow-wrap: break-word;
+    background: #ffffff;
+}
+
+.card-header {
+    padding: 0.3rem;
+    border-bottom: 0.2rem solid #c2c2c2;
+    overflow-y: none;
+    background: #f6fde4;
+}
+
+.card-body {
+    overflow-y: scroll;
+    overflow-x: scroll;
+    scrollbar-width: thin; /* Options: auto, thin */
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 1rem;
+    padding: 1rem;
+    overflow-wrap: break-word;
+}
+
+.card-footer {
+    /* margin-top: auto; */
+    border-top: 0.2rem solid #c2c2c2;
+    /* padding: 1rem; */
+    overflow-y: none;
+}

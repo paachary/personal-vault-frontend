@@ -1,0 +1,97 @@
+.btn {
+    background-color: #007bff; /* Professional Blue */
+    border: none;
+    color: white; /* White text color */
+    padding: 12px 24px; /* Space between text and border */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 4px 6px; /* Space between buttons */
+    cursor: pointer; /* Changes cursor to a hand on hover */
+    border-radius: 8px; /* Rounded corners */
+    transition-duration: 0.4s; /* Smooth transition for hover effects */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    width: 120px;
+}
+
+.add-btn {
+    background-color: #28a745; /* Green color for positive action */
+    color: white;
+}
+
+.add-btn:hover {
+    background-color: #218838;
+    transform: translateY(-1px); /* Subtle lift on hover */
+}
+
+/* Save Button (Primary Action - Blue) */
+.save-btn {
+    background-color: #007bff; /* Blue color for primary action */
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* Update Button (Secondary Action - Orange/Yellow) */
+.update-btn {
+    background-color: #ffc107; /* Orange/Yellow for modification */
+    color: black;
+}
+
+.update-btn:hover {
+    background-color: #e0a800;
+    transform: translateY(-1px);
+}
+
+/* Delete Button (Destructive Action - Red) */
+.delete-btn {
+    background-color: #dc3545; /* Red color for destructive/final action */
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+}
+
+/* Cancel Button (Nondestructive Action - Gray/Light) */
+.cancel-btn {
+    background-color: #e7e7e7; /* Light gray for secondary, non-destructive action */
+    color: black;
+    border: 1px solid #ddd;
+}
+
+.cancel-btn:hover {
+    background-color: #d4d4d4;
+    transform: translateY(-1px);
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: #333;
+}
+
+.back-btn:hover {
+    color: #007bff;
+}
+
+.btn-submit {
+    padding: 12px;
+    background-color: #0078d4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #005a9e;
+}
