@@ -1,0 +1,39 @@
+services:
+  # ── Next.js application ─────────────────────────────────────────────────────
+  nextjs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: personal-vault-nextjs
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3007
+      HOSTNAME: "0.0.0.0"
+    # The Next.js container is only reachable by Apache inside the Docker network
+    expose:
+      - "3007"
+
+  # ── Apache reverse proxy ────────────────────────────────────────────────────
+  apache:
+    image: httpd:2.4-alpine
+    container_name: personal-vault-apache
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./apache/000-default.conf:/usr/local/apache2/conf/extra/000-default.conf:ro
+    # Enable the required Apache modules and include the vhost config
+    command: >
+      sh -c "
+        sed -i
+          -e 's|#LoadModule proxy_module|LoadModule proxy_module|'
+          -e 's|#LoadModule proxy_http_module|LoadModule proxy_http_module|'
+          -e 's|#LoadModule headers_module|LoadModule headers_module|'
+          -e 's|#LoadModule rewrite_module|LoadModule rewrite_module|'
+          /usr/local/apache2/conf/httpd.conf &&
+        echo 'Include conf/extra/000-default.conf' >> /usr/local/apache2/conf/httpd.conf &&
+        httpd-foreground
+      "
+    depends_on:
+      - nextjs
